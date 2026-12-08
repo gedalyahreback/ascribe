@@ -1,0 +1,130 @@
+{
+  "schema_version": "0.1.0",
+  "template_id": "technoscribe-aeo-baseline",
+  "status": "planned",
+  "domain": "thetechnoscribe.com",
+  "language": "en",
+  "objective": "Evaluate AI discoverability and competitive positioning for independent B2B technology consulting; distinguish established services from proposed offerings. Do not infer observed market demand from simulated buyer questions.",
+  "markets": [
+    "Israel",
+    "United States",
+    "United Kingdom",
+    "United Arab Emirates",
+    "Germany",
+    "Canada"
+  ],
+  "filters": {
+    "service_category": [
+      "Technical Product Marketing",
+      "Answer Engine Optimization",
+      "Competitive Intelligence",
+      "Knowledge Management",
+      "AI Automation",
+      "Technical Writing",
+      "Developer Documentation",
+      "Sales Enablement",
+      "GTM Engineering"
+    ],
+    "industry": [
+      "Enterprise Software",
+      "Cybersecurity",
+      "Generative AI",
+      "Developer Tools",
+      "DefenseTech",
+      "Cloud & DevOps",
+      "B2B SaaS"
+    ],
+    "engagement_model": [
+      "Freelance",
+      "Consulting",
+      "Fractional",
+      "Agency",
+      "Outsourcing"
+    ],
+    "buyer_persona": [
+      "Revenue Operations",
+      "Founder / CEO",
+      "Marketing",
+      "Sales",
+      "Product",
+      "Developer Relations",
+      "Customer Success",
+      "Engineering",
+      "IT",
+      "Business Operations"
+    ],
+    "company_stage": [
+      "Pre-Seed",
+      "Seed",
+      "Series A",
+      "Series B",
+      "Series C+",
+      "Enterprise"
+    ],
+    "business_need": [
+      "AI Search Visibility",
+      "Product Launch",
+      "Brand Authority",
+      "Go-to-Market Strategy",
+      "Knowledge Management",
+      "Product Differentiation",
+      "AI Adoption",
+      "Marketing Automation",
+      "Customer Education",
+      "Developer Adoption",
+      "Sales Acceleration",
+      "Lead Generation",
+      "Workflow Automation"
+    ],
+    "contract_model": [
+      "Project-based",
+      "Retainer",
+      "Hourly",
+      "Fixed-price"
+    ]
+  },
+  "planning": {
+    "topic_count": 5,
+    "auto_add_filters": true,
+    "approval_required": true,
+    "unique_questions": 60,
+    "unbranded_share_target": 0.8,
+    "buyer_journey_stages": [
+      "Discovery",
+      "Evaluation",
+      "Decision"
+    ],
+    "sampling": "balanced tagged sample; not Cartesian product"
+  },
+  "execution": {
+    "providers": [
+      "openai",
+      "google",
+      "anthropic"
+    ],
+    "repetitions": 2,
+    "planned_answer_count": 360,
+    "web_grounding": true,
+    "max_budget_usd": null,
+    "require_explicit_budget": true,
+    "approval_required": true
+  },
+  "evaluation": {
+    "metrics": [
+      "unbranded_mention_rate",
+      "unbranded_recommendation_rate",
+      "owned_source_citation_rate",
+      "competitor_mentions",
+      "verified_claim_accuracy",
+      "repeat_agreement",
+      "cost_per_valid_answer"
+    ],
+    "retain_raw_evidence": true
+  },
+  "notes": [
+    "Filter values preserve the saved research configuration; overlapping categories are allowed as multi-label tags.",
+    "Market labels indicate intended scenario, not verified physical user location.",
+    "Provider API outputs are not equivalent to consumer chat applications.",
+    "No live calls are authorized by this template alone."
+  ]
+}
