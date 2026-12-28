@@ -1,8 +1,8 @@
-# The TechnoScribe GTM Engine
+# Ascribe by The TechnoScribe
 
 AI-powered GTM engineering platform for commercial intelligence, account enrichment, CRM integration, lead qualification, workflow automation and revenue analytics. Includes a modular Answer Engine Optimization (AEO/GEO) research engine.
 
-**Status: planning and architecture baseline.** This repository does not yet contain a working research engine, CRM synchronization or production deployment.
+**Status: architecture baseline plus standalone local Lead Radar prototype.** The AEO research engine, shared CRM synchronization, and production deployment remain planned.
 
 ## Purpose
 
@@ -18,6 +18,11 @@ Build and validate a practical, evidence-driven GTM system using The TechnoScrib
 | Measurement | Conversion analytics, attribution, AI visibility trends, cost and reliability |
 
 AEO is an internal module, not a separate product or repository. The Payload and WhatsApp Intelligence remain separate systems with authorized, documented integration boundaries. AI-generated recommendations are research observations, not verified demand or buying signals.
+
+## Consolidated components
+
+- [Lead Radar prototype](modules/demand-intelligence/lead-radar/README.md): local discovery, CSV intake, prospect review and export.
+- [Relationship intelligence](modules/account-enrichment/relationship-intelligence/README.md): LinkedOut concept migrated to account enrichment. No private contact data or legacy credentials included.
 
 ## Project documentation
 

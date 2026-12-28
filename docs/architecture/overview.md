@@ -40,7 +40,7 @@ AI visibility observations and real demand evidence must be stored separately. A
 | apps/ | API and dashboard when justified |
 | docs/ | Architecture, decisions, implementation guides and case studies |
 
-Only paths containing substantive files are created at the planning stage; the remaining paths are intentional future structure.
+Lead Radar is now a standalone local prototype under modules/demand-intelligence/lead-radar/. The relationship-intelligence concept under modules/account-enrichment/relationship-intelligence/ is a specification. These are not yet integrated with canonical data contracts; remaining paths are intentional future structure.
 
 ## Shared contracts (planned)
 

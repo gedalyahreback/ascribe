@@ -29,3 +29,10 @@ dist/
 build/
 coverage/
 .DS_Store
+
+# Local prospect and contact data
+*.sqlite3-*
+*.sqlite-*
+*.db-*
+*.csv
+*.csv.*
