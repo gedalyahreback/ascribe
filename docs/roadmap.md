@@ -38,3 +38,7 @@ Release numbers are targets, not tags or shipped functionality. The week-by-week
 ## Portfolio evidence
 
 Produce sanitized demonstrations of CRM upserts, webhook and n8n traces, API adapter tests, SQL/data modeling, evidence-based scoring, AI evaluation, human approval gates, attribution, cost controls, retry behavior and measurable outcomes. Record actual implementation and results rather than claiming planned features as professional experience.
+
+## Consolidation baseline
+
+Lead Radar supplies the local demand-discovery prototype and CSV importer. Validate on synthetic fixtures in Weeks 1 and 8. Relationship intelligence (formerly LinkedOut) is a concept for Week 6: approved data intake, entity resolution, evidence-backed organizational charts, and CRM adapters. Preserve original repositories and back up local databases before migration. Existing release gates remain in effect.
